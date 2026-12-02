@@ -130,6 +130,7 @@ In case you plan to organize online competition you may find the list useful.
 
 
 ## Related Awesome Lists
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - English and Chinese robotics development resources covering software, hardware, models, datasets, and benchmarks.
 - [Awesome Robotics](https://github.com/kiloreux/awesome-robotics/)
 - [Awesome Robotics Libraries](https://github.com/jslee02/awesome-robotics-libraries)
 - [Awesome ROS2](https://github.com/fkromer/awesome-ros2)
